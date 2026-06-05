@@ -1,0 +1,14 @@
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\bin\Debug\net10.0\DZ10.exe
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\bin\Debug\net10.0\DZ10.deps.json
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\bin\Debug\net10.0\DZ10.runtimeconfig.json
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\bin\Debug\net10.0\DZ10.dll
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\bin\Debug\net10.0\DZ10.pdb
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\DZ10.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\DZ10.AssemblyInfoInputs.cache
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\DZ10.AssemblyInfo.cs
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\DZ10.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\DZ10.dll
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\refint\DZ10.dll
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\DZ10.pdb
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\DZ10.genruntimeconfig.cache
+D:\MetaPrograming\С#meta_dz\DZ10\DZ10\obj\Debug\net10.0\ref\DZ10.dll
